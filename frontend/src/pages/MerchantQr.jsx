@@ -16,7 +16,7 @@ export default function MerchantQr() {
   const [loading, setLoading] = useState(false)
 
   useEffect(() => { dispatch(fetchUpiIds()) }, [dispatch])
-  useEffect(() => { if (upiIds[0] && !vpa) setVpa(upiIds[0].vpa) }, [upiIds])
+  useEffect(() => { if (upiIds[0] && !vpa) setVpa(upiIds[0].vpa) }, [upiIds, vpa])
 
   const generate = async (e) => {
     e.preventDefault()

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useDispatch } from 'react-redux'
 import { userApi } from '../api/user'
 import { pushToast } from '../slices/toastSlice'
-import { User, ShieldCheck, Lock, Settings as SettingsIcon } from 'lucide-react'
+import { User, ShieldCheck, Settings as SettingsIcon } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function Profile() {

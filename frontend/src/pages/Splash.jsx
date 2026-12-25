@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useSelector } from 'react-redux'
-import Logo from '../components/Logo'
+
 
 export default function Splash() {
   const navigate = useNavigate()
