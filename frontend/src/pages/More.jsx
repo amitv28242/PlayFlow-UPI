@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import {
   Wallet, Users, Split, CalendarClock, Smartphone, Gift, ShieldCheck,
   MessageSquareWarning, BarChart3, ArrowLeftRight, Store, ScanLine,
-  Bell, Settings as SettingsIcon, Landmark, QrCode, HandCoins,
+  Bell, Settings as SettingsIcon, Landmark, HandCoins,
 } from 'lucide-react'
 
 const SECTIONS = [
